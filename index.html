@@ -1,0 +1,287 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Galeria das peças, percursos e efeitos de luz do Lazer Land, com capturas reais em Unity para Android.">
+  <meta name="color-scheme" content="dark">
+  <title>Ótica em jogo · Lazer Land</title>
+  <link rel="icon" href="assets/icone.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="estilo.css">
+  <script defer src="galeria.js"></script>
+</head>
+<body>
+  <a class="skip" href="#catalogo">Saltar para as peças</a>
+  <header class="topo">
+    <div class="limite barra">
+      <a class="marca" href="#" aria-label="Lazer Land, início"><img src="assets/icone.svg" width="31" height="31" alt=""> <span>Lazer Land</span></a>
+      <nav aria-label="Secções da galeria"><a href="#catalogo">Peças</a><a href="#capturas">Capturas</a><a href="#propostas">Melhorias</a></nav>
+    </div>
+  </header>
+  <main>
+    <section class="limite hero" aria-labelledby="herotitulo">
+      <div>
+        <p class="rotulo">GALERIA DO JOGO <span>Unity 0.6.1 · Android</span></p>
+        <h1 id="herotitulo">Ótica<br>em <em>jogo.</em></h1>
+        <p class="intro">Segue o raio e percebe o que muda: a direção, a cor, a força ou a batida em que a luz chega.</p>
+        <a class="botao primario" href="#catalogo">Explorar as peças</a>
+      </div>
+      <figure class="hero-figura">
+        <a href="assets/ac16.webp" data-zoom data-title="Inversor de fase · Academia" data-alt="Dois raios azuis percorrem braços distintos até ao mesmo cristal.">
+          <img width="870" height="1238" src="assets/ac16.webp" alt="Dois raios azuis percorrem braços distintos até ao mesmo cristal." fetchpriority="high">
+        </a>
+        <figcaption><span>INTERFERÊNCIA</span> Dois percursos, um cristal. <span>Captura real · Academia</span></figcaption>
+      </figure>
+    </section>
+    <section class="limite guia" aria-labelledby="guia-titulo">
+      <div class="guia-texto"><p class="mini">COMO LER UM FEIXE</p><h2 id="guia-titulo">Começa pela entrada.</h2><p>Se o cristal não acender, confirma primeiro se a luz chega. Só depois verifica se o feixe cumpre as condições do alvo.</p></div>
+      <ol class="guia-passos">
+        <li><span>01</span><strong>De onde vem?</strong><span>Segue a fonte até à primeira peça.</span></li>
+        <li><span>02</span><strong>O que mudou?</strong><span>Procura uma curva, perda de potência ou mudança de cor.</span></li>
+        <li><span>03</span><strong>Quando chegou?</strong><span>Se houver relógio, confirma as duas batidas.</span></li>
+      </ol>
+    </section>
+    <section id="catalogo" class="limite secao" aria-labelledby="catalogo-titulo">
+      <div class="secao-titulo"><div><p class="mini">O QUE JÁ ESTÁ NO JOGO</p><h2 id="catalogo-titulo">Catálogo de peças</h2></div><p>17 peças ajustáveis, 2 óticas fixas dos capítulos originais e 3 elementos do tabuleiro. Seleciona uma captura para a ver maior.</p></div>
+      <div class="filtros" id="filtros" hidden>
+        <label for="pesquisa">Procurar peça<input id="pesquisa" type="search" placeholder="Ex.: prisma, batida, fase…" autocomplete="off"></label>
+        <fieldset><legend>Filtrar por função</legend><div class="chips">
+          <button type="button" data-filtro="todas" aria-pressed="true">Todas</button>
+          <button type="button" data-filtro="percurso" aria-pressed="false">Percurso</button>
+          <button type="button" data-filtro="cor" aria-pressed="false">Cor</button>
+          <button type="button" data-filtro="sinal" aria-pressed="false">Sinal</button>
+          <button type="button" data-filtro="tempo" aria-pressed="false">Tempo</button>
+          <button type="button" data-filtro="tabuleiro" aria-pressed="false">Tabuleiro</button>
+        </div></fieldset>
+      </div>
+      <p class="resultado" id="resultado" role="status" aria-live="polite"></p>
+      <div class="grelha" id="pecas"><article class="peca" id="peca-espelho" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ac01.webp" data-zoom data-title="Espelho plano" data-alt="Captura do tabuleiro em Unity para Android: espelho plano no circuito." aria-label="Ampliar captura: Espelho plano">
+    <img src="assets/ac01-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: espelho plano no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Academia · AC01</span></div>
+    <h3>Espelho plano</h3><p>Um feixe entra e sai pelo lado adjacente. Toca para trocar a direção do desvio.</p><p><strong>Como ler:</strong> Procura a placa retangular inclinada; a face do espelho indica a curva. A imagem mostra a lição do espelho plano.</p>
+  </div>
+</article>
+<article class="peca" id="peca-rotor" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ot1.webp" data-zoom data-title="Rotor manual" data-alt="Captura do tabuleiro em Unity para Android: rotor manual no circuito." aria-label="Ampliar captura: Rotor manual">
+    <img src="assets/ot1-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: rotor manual no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Oficina · OT1</span></div>
+    <h3>Rotor manual</h3><p>Redireciona o raio 90° à esquerda ou à direita. O toque troca o sentido; não há relógio.</p><p><strong>Como ler:</strong> A roda no centro assinala a curva; segue o raio até à saída ativa.</p>
+  </div>
+</article>
+<article class="peca" id="peca-divergente" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ot2.webp" data-zoom data-title="Espelho divergente" data-alt="Captura do tabuleiro em Unity para Android: espelho divergente no circuito." aria-label="Ampliar captura: Espelho divergente">
+    <img src="assets/ot2-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: espelho divergente no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Oficina · OT2</span></div>
+    <h3>Espelho divergente</h3><p>Abre uma entrada em três caminhos: um em frente e dois laterais.</p><p><strong>Como ler:</strong> O feixe deve chegar à entrada certa. Se chegar pelo lado errado, não há leque de saídas.</p>
+  </div>
+</article>
+<article class="peca" id="peca-convergente" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ot3.webp" data-zoom data-title="Espelho convergente" data-alt="Captura do tabuleiro em Unity para Android: espelho convergente no circuito." aria-label="Ampliar captura: Espelho convergente">
+    <img src="assets/ot3-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: espelho convergente no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Oficina · OT3</span></div>
+    <h3>Espelho convergente</h3><p>Recebe luz por dois lados opostos e entrega um único feixe concentrado.</p><p><strong>Como ler:</strong> Procura duas entradas acesas. Um só feixe não produz a saída concentrada.</p>
+  </div>
+</article>
+<article class="peca" id="peca-filtro" data-categoria="cor">
+  <a class="peca-visual" href="assets/ot4.webp" data-zoom data-title="Filtro de cor" data-alt="Captura do tabuleiro em Unity para Android: filtro de cor no circuito." aria-label="Ampliar captura: Filtro de cor">
+    <img src="assets/ot4-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: filtro de cor no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Cor</span><span>Oficina · OT4</span></div>
+    <h3>Filtro de cor</h3><p>Deixa passar apenas a banda selecionada, desde que já exista no feixe. Não pinta a luz.</p><p><strong>Como ler:</strong> Compara o tom antes e depois do vidro. Se a cor pedida estiver ausente, o raio para.</p>
+  </div>
+</article>
+<article class="peca" id="peca-indexado" data-categoria="tempo">
+  <a class="peca-visual" href="assets/ac02.webp" data-zoom data-title="Rotor indexado" data-alt="Captura do tabuleiro em Unity para Android: rotor indexado no circuito." aria-label="Ampliar captura: Rotor indexado">
+    <img src="assets/ac02-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: rotor indexado no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Tempo</span><span>Academia · AC02</span></div>
+    <h3>Rotor indexado</h3><p>Alterna o sentido do quarto de volta entre a primeira e a segunda batida; o toque muda o eixo da entrada.</p><p><strong>Como ler:</strong> Confirma primeiro a entrada. Depois avança a batida para ver a outra saída.</p>
+  </div>
+</article>
+<article class="peca" id="peca-prisma" data-categoria="cor">
+  <a class="peca-visual" href="assets/ac06.webp" data-zoom data-title="Prisma espectral" data-alt="Captura do tabuleiro em Unity para Android: prisma espectral no circuito." aria-label="Ampliar captura: Prisma espectral">
+    <img src="assets/ac06-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: prisma espectral no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Cor</span><span>Academia · AC06</span></div>
+    <h3>Prisma espectral</h3><p>Separa a luz em componentes vermelha, verde e azul. A orientação troca os ramos laterais.</p><p><strong>Como ler:</strong> O verde fica no eixo. Segue os dois braços laterais para distinguir vermelho e azul.</p>
+  </div>
+</article>
+<article class="peca" id="peca-cubo" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ac07.webp" data-zoom data-title="Cubo divisor" data-alt="Captura do tabuleiro em Unity para Android: cubo divisor no circuito." aria-label="Ampliar captura: Cubo divisor">
+    <img src="assets/ac07-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: cubo divisor no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Academia · AC07</span></div>
+    <h3>Cubo divisor</h3><p>Reparte a potência entre a saída reta e a refletida. O cubo padrão distribui 65% em frente e 35% na curva.</p><p><strong>Como ler:</strong> Segue ambos os ramos. Há níveis que usam uma divisão diferente, como os 50/50 da interferência.</p>
+  </div>
+</article>
+<article class="peca" id="peca-dicroico" data-categoria="cor">
+  <a class="peca-visual" href="assets/ac08.webp" data-zoom data-title="Filtro dicróico" data-alt="Captura do tabuleiro em Unity para Android: filtro dicróico no circuito." aria-label="Ampliar captura: Filtro dicróico">
+    <img src="assets/ac08-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: filtro dicróico no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Cor</span><span>Academia · AC08</span></div>
+    <h3>Filtro dicróico</h3><p>Encaminha uma banda cromática pelo ramo refletido e deixa as outras componentes seguir em frente.</p><p><strong>Como ler:</strong> Ao contrário do filtro de cor, esta peça usa também a luz que não deixa passar em frente.</p>
+  </div>
+</article>
+<article class="peca" id="peca-polarizador" data-categoria="sinal">
+  <a class="peca-visual" href="assets/ac09.webp" data-zoom data-title="Polarizador" data-alt="Captura do tabuleiro em Unity para Android: polarizador no circuito." aria-label="Ampliar captura: Polarizador">
+    <img src="assets/ac09-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: polarizador no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Sinal</span><span>Academia · AC09</span></div>
+    <h3>Polarizador</h3><p>Orienta a luz num eixo. Uma segunda grelha no eixo incompatível bloqueia o feixe, mesmo sendo da cor certa.</p><p><strong>Como ler:</strong> As riscas dão a direção da grelha; compara-as entre as peças.</p>
+  </div>
+</article>
+<article class="peca" id="peca-atenuador" data-categoria="sinal">
+  <a class="peca-visual" href="assets/ac10.webp" data-zoom data-title="Atenuador" data-alt="Captura do tabuleiro em Unity para Android: atenuador no circuito." aria-label="Ampliar captura: Atenuador">
+    <img src="assets/ac10-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: atenuador no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Sinal</span><span>Academia · AC10</span></div>
+    <h3>Atenuador</h3><p>Reduz a potência para metade sem mudar a cor ou o rumo; na outra posição deixa a luz seguir com a força original.</p><p><strong>Como ler:</strong> Um cristal delicado pode ficar apagado por excesso de potência. Compara a intensidade dos dois lados.</p>
+  </div>
+</article>
+<article class="peca" id="peca-atraso" data-categoria="tempo">
+  <a class="peca-visual" href="assets/ac11.webp" data-zoom data-title="Linha de atraso" data-alt="Captura do tabuleiro em Unity para Android: linha de atraso no circuito." aria-label="Ampliar captura: Linha de atraso">
+    <img src="assets/ac11-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: linha de atraso no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Tempo</span><span>Academia · AC11</span></div>
+    <h3>Linha de atraso</h3><p>Adia a chegada por uma batida. Níveis com pulsos podem mostrar o feixe a sair só na batida seguinte.</p><p><strong>Como ler:</strong> A regra é guardar e entregar depois, não bloquear definitivamente. Avança a batida para observar a saída.</p>
+  </div>
+</article>
+<article class="peca" id="peca-obturador" data-categoria="tempo">
+  <a class="peca-visual" href="assets/ac12.webp" data-zoom data-title="Obturador" data-alt="Captura do tabuleiro em Unity para Android: obturador no circuito." aria-label="Ampliar captura: Obturador">
+    <img src="assets/ac12-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: obturador no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Tempo</span><span>Academia · AC12</span></div>
+    <h3>Obturador</h3><p>Abre numa batida e bloqueia na outra. Não guarda a luz para mais tarde.</p><p><strong>Como ler:</strong> A íris marca se a passagem está aberta. Confirma a batida antes de procurar um erro no trajeto.</p>
+  </div>
+</article>
+<article class="peca" id="peca-comutador" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ac13.webp" data-zoom data-title="Comutador ótico" data-alt="Captura do tabuleiro em Unity para Android: comutador ótico no circuito." aria-label="Ampliar captura: Comutador ótico">
+    <img src="assets/ac13-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: comutador ótico no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Academia · AC13</span></div>
+    <h3>Comutador ótico</h3><p>Um feixe de controlo habilita a passagem do feixe principal. A orientação escolhe a saída deste último.</p><p><strong>Como ler:</strong> Segue o sinal de controlo até à porta própria. A sua cor não se mistura com o feixe principal.</p>
+  </div>
+</article>
+<article class="peca" id="peca-isolador" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ac14.webp" data-zoom data-title="Isolador" data-alt="Captura do tabuleiro em Unity para Android: isolador no circuito." aria-label="Ampliar captura: Isolador">
+    <img src="assets/ac14-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: isolador no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Academia · AC14</span></div>
+    <h3>Isolador</h3><p>Só transmite no sentido permitido pela seta. O mesmo feixe vindo de outro lado é bloqueado.</p><p><strong>Como ler:</strong> Lê a seta à chegada do raio, não apenas a orientação geral no tabuleiro.</p>
+  </div>
+</article>
+<article class="peca" id="peca-fibra" data-categoria="percurso">
+  <a class="peca-visual" href="assets/ac15.webp" data-zoom data-title="Ponte de fibra" data-alt="Captura do tabuleiro em Unity para Android: ponte de fibra no circuito." aria-label="Ampliar captura: Ponte de fibra">
+    <img src="assets/ac15-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: ponte de fibra no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Percurso</span><span>Academia · AC15</span></div>
+    <h3>Ponte de fibra</h3><p>Conduz a luz entre dois encaixes compatíveis, por baixo do tabuleiro. Permite cruzar um feixe à superfície.</p><p><strong>Como ler:</strong> As duas tomadas precisam de estar alinhadas com a entrada. O intervalo sem raio à superfície é intencional.</p>
+  </div>
+</article>
+<article class="peca" id="peca-fase" data-categoria="sinal">
+  <a class="peca-visual" href="assets/ac16.webp" data-zoom data-title="Inversor de fase" data-alt="Captura do tabuleiro em Unity para Android: inversor de fase no circuito." aria-label="Ampliar captura: Inversor de fase">
+    <img src="assets/ac16-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: inversor de fase no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Sinal</span><span>Academia · AC16</span></div>
+    <h3>Inversor de fase</h3><p>Troca a fase por meia volta sem alterar cor ou percurso. Dois ramos coerentes em oposição podem cancelar-se; alinhados, podem reforçar-se.</p><p><strong>Como ler:</strong> Se ambos chegam e o cristal continua apagado, o problema pode estar na fase, não na direção.</p>
+  </div>
+</article>
+<article class="peca" id="peca-prisma-fixo" data-categoria="cor">
+  <div class="peca-visual esquema">
+    <svg viewBox="0 0 360 245" role="img" aria-labelledby="prisma-esquema-titulo"><title id="prisma-esquema-titulo">Esquema: um feixe branco chega ao prisma e sai separado em três cores.</title>
+      <path d="M22 126H124" stroke="#f8f3d9" stroke-width="5"/><path d="M155 51L213 173H99Z" fill="#174653" stroke="#a8f3ec" stroke-width="3"/><path d="M166 123L305 59" stroke="#ff8d8a" stroke-width="5"/><path d="M169 129H318" stroke="#88efae" stroke-width="5"/><path d="M171 136L298 196" stroke="#95b9ff" stroke-width="5"/>
+    </svg>
+    <span>Esquema ilustrativo · não é captura</span>
+  </div>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Cor</span><span>Peça fixa · Capítulos</span></div>
+    <h3>Prisma fixo</h3><p>O lado ativo vem definido pelo nível. O prisma separa os canais de um feixe e também pode fazer coincidir canais que cheguem pelos lados certos.</p><p><strong>Como ler:</strong> roda as peças à volta do prisma para mudar os percursos; este prisma não roda.</p>
+  </div>
+</article>
+<article class="peca" id="peca-filtro-fixo" data-categoria="cor">
+  <div class="peca-visual esquema">
+    <svg viewBox="0 0 360 245" role="img" aria-labelledby="filtro-esquema-titulo"><title id="filtro-esquema-titulo">Esquema: luz branca chega ao vidro fixo; só o canal do vidro prossegue.</title>
+      <path d="M22 126H145" stroke="#f8f3d9" stroke-width="5"/><path d="M151 64L204 84V183L151 164Z" fill="#235946" stroke="#91efbd" stroke-width="3"/><path d="M175 126H326" stroke="#88efae" stroke-width="5"/><path d="M159 81L191 92M159 95L191 106M159 109L191 120M159 151L191 162" stroke="#70b694" stroke-width="2"/>
+    </svg>
+    <span>Esquema ilustrativo · não é captura</span>
+  </div>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Cor</span><span>Peça fixa · Capítulos</span></div>
+    <h3>Filtro fixo</h3><p>Deixa passar apenas os canais presentes no vidro. A cor do filtro vem definida pelo nível, sem seletor.</p><p><strong>Como ler:</strong> compara a cor do vidro com as componentes da fonte; o filtro nunca acrescenta luz de outra cor.</p>
+  </div>
+</article>
+<article class="peca" id="peca-emissor" data-categoria="tabuleiro">
+  <a class="peca-visual" href="assets/ot3.webp" data-zoom data-title="Emissor" data-alt="Captura do tabuleiro em Unity para Android: emissor no circuito." aria-label="Ampliar captura: Emissor">
+    <img src="assets/ot3-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: emissor no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Tabuleiro</span><span>Elemento fixo · OT3</span></div>
+    <h3>Emissor</h3><p>É a origem da luz. A fonte define a direção e a cor com que o raio começa.</p><p><strong>Como ler:</strong> Os dois emissores de cor desta captura alimentam a lente convergente.</p>
+  </div>
+</article>
+<article class="peca" id="peca-cristal" data-categoria="tabuleiro">
+  <a class="peca-visual" href="assets/ot2.webp" data-zoom data-title="Cristal" data-alt="Captura do tabuleiro em Unity para Android: cristal no circuito." aria-label="Ampliar captura: Cristal">
+    <img src="assets/ot2-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: cristal no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Tabuleiro</span><span>Elemento fixo · OT2</span></div>
+    <h3>Cristal</h3><p>É o objetivo. Pode pedir cor, potência, eixo, fase ou uma batida; iluminar o local não basta.</p><p><strong>Como ler:</strong> Os três cristais acesos mostram que os três ramos chegaram corretamente.</p>
+  </div>
+</article>
+<article class="peca" id="peca-bloco" data-categoria="tabuleiro">
+  <a class="peca-visual" href="assets/ot1.webp" data-zoom data-title="Bloco opaco" data-alt="Captura do tabuleiro em Unity para Android: bloco opaco no circuito." aria-label="Ampliar captura: Bloco opaco">
+    <img src="assets/ot1-mini.webp" width="500" height="711" loading="lazy" decoding="async" alt="Captura do tabuleiro em Unity para Android: bloco opaco no circuito.">
+  </a>
+  <div class="peca-texto"><div class="detalhe"><span class="tipo">Tabuleiro</span><span>Elemento fixo · OT1</span></div>
+    <h3>Bloco opaco</h3><p>Corta o raio que embate nele. Não o desvia e não é uma peça ajustável.</p><p><strong>Como ler:</strong> O cubo cinzento no fim da ramificação é o obstáculo, não um cristal apagado.</p>
+  </div>
+</article></div>
+      <div id="sem-resultados" class="vazio" hidden><p>Não encontrei peças com estes critérios.</p><button class="botao" id="limpar" type="button">Limpar pesquisa</button></div>
+    </section>
+    <section id="capturas" class="limite secao" aria-labelledby="capturas-titulo">
+      <div class="secao-titulo"><div><p class="mini">UNITY NATIVO · ANDROID</p><h2 id="capturas-titulo">Arquivo visual da versão 0.6.0</h2></div><p>Imagens reais da versão 0.6.0, recortadas para destacar o tabuleiro. Podem mostrar uma batida ou um estado ainda por resolver.</p></div>
+      <div class="folhas">
+        <figure>
+      <a href="assets/folha-1.webp" data-zoom data-title="Oficina: quatro peças fundamentais" data-alt="Rotor manual, divergente, convergente e filtro de cor." aria-label="Ampliar: Oficina: quatro peças fundamentais"><img src="assets/folha-1.webp" width="1408" height="485" loading="lazy" decoding="async" alt="Rotor manual, divergente, convergente e filtro de cor."></a>
+      <figcaption><strong>Oficina: quatro peças fundamentais</strong>Rotor manual, divergente, convergente e filtro de cor.</figcaption>
+    </figure>
+<figure>
+      <a href="assets/folha-2.webp" data-zoom data-title="Orientação e distribuição" data-alt="Rotor indexado, prisma espectral, cubo divisor e filtro dicróico." aria-label="Ampliar: Orientação e distribuição"><img src="assets/folha-2.webp" width="1408" height="485" loading="lazy" decoding="async" alt="Rotor indexado, prisma espectral, cubo divisor e filtro dicróico."></a>
+      <figcaption><strong>Orientação e distribuição</strong>Rotor indexado, prisma espectral, cubo divisor e filtro dicróico.</figcaption>
+    </figure>
+<figure>
+      <a href="assets/folha-3.webp" data-zoom data-title="Força e cadência" data-alt="Polarizador, atenuador, linha de atraso e obturador." aria-label="Ampliar: Força e cadência"><img src="assets/folha-3.webp" width="1408" height="485" loading="lazy" decoding="async" alt="Polarizador, atenuador, linha de atraso e obturador."></a>
+      <figcaption><strong>Força e cadência</strong>Polarizador, atenuador, linha de atraso e obturador.</figcaption>
+    </figure>
+<figure>
+      <a href="assets/folha-4.webp" data-zoom data-title="Circuitos ligados" data-alt="Comutador, isolador, ponte de fibra e inversor de fase." aria-label="Ampliar: Circuitos ligados"><img src="assets/folha-4.webp" width="1408" height="485" loading="lazy" decoding="async" alt="Comutador, isolador, ponte de fibra e inversor de fase."></a>
+      <figcaption><strong>Circuitos ligados</strong>Comutador, isolador, ponte de fibra e inversor de fase.</figcaption>
+    </figure>
+      </div>
+    </section>
+    <section class="limite secao" aria-labelledby="video-titulo">
+      <div class="secao-titulo"><div><p class="mini">CAPTURA NATIVA · 0.6.1</p><h2 id="video-titulo">A ponte reage em par</h2></div>
+      <p>O primeiro terminal alinhado não cria uma saída. Quando o segundo encaixa, os dois ganham o pulso verde e o feixe reaparece junto do cristal. O percurso azul continua independente.</p></div>
+      <video controls playsinline preload="metadata" poster="assets/ac15.webp" style="display:block;width:min(100%,360px);margin:1rem auto;border-radius:20px">
+        <source src="assets/fibra-061-demo.mp4" type="video/mp4">
+        <a href="assets/fibra-061-demo.mp4">Descarregar o vídeo</a>
+      </video>
+    </section>
+    <section id="propostas" class="limite secao" aria-labelledby="propostas-titulo">
+      <div class="secao-titulo"><div><p class="mini proposta">PROPOSTAS · NÃO IMPLEMENTADAS</p><h2 id="propostas-titulo">O que tornaria<br>a luz mais clara</h2></div><p>Ideias para a próxima revisão de efeitos. Não são funcionalidades já presentes nas capturas.</p></div>
+      <div class="ideias">
+        <article><span class="marca-ideia">TEMPO</span><h3>Ver quando a luz chega</h3><p>Uma pista opcional no relógio mostraria que recetor está previsto para a próxima batida, sem revelar o percurso.</p></article>
+        <article><span class="marca-ideia">PERCURSO</span><h3>Inspecionar a ligação</h3><p>Ao manter o dedo num terminal, uma vista auxiliar poderia realçar a conduta sob o tabuleiro sem criar um segundo feixe visível no jogo.</p></article>
+        <article><span class="marca-ideia">SINAL</span><h3>Explicar por que não acendeu</h3><p>O cristal separaria cor, potência, eixo e fase com pequenas marcas próprias. A luz que chega mas não cumpre o requisito teria um sinal de erro no ponto de incidência.</p></article>
+        <article><span class="marca-ideia">COR</span><h3>Dar uma forma ao espetro</h3><p>Símbolos diferentes para os canais permitiriam seguir as saídas mesmo quando é difícil distinguir vermelho, verde e azul.</p></article>
+      </div>
+    </section>
+  </main>
+  <footer class="limite rodape"><p><strong>Lazer Land</strong> · Galeria de Ótica</p><p>Capturas Unity 0.6.1 · Android físico · Sem recursos externos</p></footer>
+  <dialog id="ampliador" aria-labelledby="ampliador-titulo">
+    <div class="dialog-topo"><h2 id="ampliador-titulo">Captura</h2><button class="botao" type="button" id="fechar">Fechar</button></div>
+    <img id="ampliador-imagem" alt="">
+  </dialog>
+</body>
+</html>
